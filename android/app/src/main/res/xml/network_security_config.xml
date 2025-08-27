@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">10.0.0.0</domain>
+        <domain includeSubdomains="true">192.168.0.0</domain>
+        <!-- Video streaming domains -->
+        <domain includeSubdomains="true">vidsrc.to</domain>
+        <domain includeSubdomains="true">vidsrc.me</domain>
+        <domain includeSubdomains="true">vidsrc.pro</domain>
+        <domain includeSubdomains="true">2embed.cc</domain>
+        <domain includeSubdomains="true">embed.smashystream.com</domain>
+        <domain includeSubdomains="true">multiembed.mov</domain>
+        <domain includeSubdomains="true">autoembed.cc</domain>
+        <domain includeSubdomains="true">embedplay.net</domain>
+        <domain includeSubdomains="true">moviesapi.club</domain>
+        <domain includeSubdomains="true">dbgo.fun</domain>
+        <domain includeSubdomains="true">2anime.xyz</domain>
+        <!-- CDN and media domains -->
+        <domain includeSubdomains="true">googleapis.com</domain>
+        <domain includeSubdomains="true">gstatic.com</domain>
+        <domain includeSubdomains="true">youtube.com</domain>
+        <domain includeSubdomains="true">ytimg.com</domain>
+        <domain includeSubdomains="true">tmdb.org</domain>
+    </domain-config>
+    
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <!-- Trust system CAs -->
+            <certificates src="system"/>
+            <!-- Additionally trust user added CAs -->
+            <certificates src="user"/>
+        </trust-anchors>
+    </base-config>
+</network-security-config>
